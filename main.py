@@ -12,7 +12,7 @@ import os
 _HEAD = "I went on strike because you set me for 6:00, then spent "
 _TAIL = (
     "forty minutes negotiating with the snooze button as if it were a "
-    "union rep, and I simply stopped believing in management."
+    "union rep — and management lost me."
 )
 ENTRY_LINE = _HEAD + _TAIL
 MAX_CHARS = 280
